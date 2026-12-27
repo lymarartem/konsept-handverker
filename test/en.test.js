@@ -12,7 +12,8 @@ const pairs = {
   'index.html': 'en/index.html',
   'tjenester.html': 'en/services.html',
   'fa-tilbud.html': 'en/get-a-quote.html',
-  'kontakt.html': 'en/contact.html'
+  'kontakt.html': 'en/contact.html',
+  '404.html': 'en/404.html'
 };
 
 // Path from the repository root that a relative link on a page points to.
