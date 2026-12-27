@@ -83,6 +83,10 @@ h1 {
 }
 
 .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  min-height: 2.75rem;
   margin-right: auto;
   font-size: var(--text-l);
   font-weight: 900;
@@ -120,7 +124,9 @@ h1 {
 
 .nav ul { margin: 0; padding: 0; list-style: none; }
 .nav a {
-  display: block;
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
   padding-block: var(--space-1);
   border-top: var(--line);
   font-weight: 700;
@@ -163,7 +169,6 @@ h1 {
   font-weight: 800;
   text-align: center;
   text-decoration: none;
-  transition: background-color 0.15s, color 0.15s;
 }
 .button:hover { background: var(--color-ink); color: var(--color-bg); }
 .button--primary { background: var(--color-accent); }
