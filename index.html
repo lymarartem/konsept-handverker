@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="home.title">Strøm &amp; Stø – elektriker i Oslo (konsept)</title>
   <meta name="description" content="Konseptnettside for Strøm &amp; Stø, en oppdiktet elektriker i Oslo. Laget for portefølje." data-i18n-attr="content:home.description">
+  <link rel="alternate" hreflang="nb" href="index.html">
+  <link rel="alternate" hreflang="en" href="en/index.html">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="js/i18n.js" defer></script>
   <script src="js/nav.js" defer></script>
 </head>
 <body>
@@ -16,9 +17,9 @@
   <header class="header">
     <div class="wrap header__row">
       <a class="logo" href="index.html">Strøm <span class="logo__amp">&amp;</span> Stø</a>
-      <div class="lang" role="group" aria-label="Språk" data-i18n-attr="aria-label:lang.label" hidden>
-        <button type="button" data-lang="nb" aria-pressed="true" lang="nb">NO</button>
-        <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      <div class="lang" role="group" aria-label="Språk" data-i18n-attr="aria-label:lang.label">
+        <a href="index.html" lang="nb" hreflang="nb" aria-current="true">NO</a>
+        <a href="en/index.html" lang="en" hreflang="en">EN</a>
       </div>
       <button class="burger" type="button" aria-expanded="false" aria-controls="meny" hidden>
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
