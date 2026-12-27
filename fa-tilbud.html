@@ -9,6 +9,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <script src="js/i18n.js" defer></script>
   <script src="js/nav.js" defer></script>
+  <script src="js/tilbud.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#innhold" data-i18n="skip">Hopp til innholdet</a>
@@ -38,7 +39,80 @@
   <main id="innhold">
     <section class="wrap page">
       <h1 data-i18n="quote.heading">Få tilbud</h1>
-      <p class="stub" data-i18n="stub">Denne siden er under arbeid.</p>
+      <p class="lead" data-i18n="quote.lead">Beskriv jobben du trenger elektriker til. Skjemaet er en demo, og ingenting blir sendt.</p>
+      <noscript><p class="notice">Skjemaet krever JavaScript. Dette er en demo — forespørselen sendes ikke.</p></noscript>
+
+      <form class="form" method="dialog" data-demo>
+        <div class="field">
+          <label for="f-type" data-i18n="quote.type">Type arbeid</label>
+          <select id="f-type" name="type" required>
+            <option value="" data-i18n="quote.type.choose">Velg tjeneste</option>
+            <optgroup label="Bolig" data-i18n-attr="label:quote.group.home">
+              <option value="circuits" data-i18n="quote.service.circuits">Nye kurser og stikkontakter</option>
+              <option value="board" data-i18n="quote.service.board">Oppgradering av sikringsskap</option>
+              <option value="renovation" data-i18n="quote.service.renovation">Elektrisk anlegg ved oppussing</option>
+            </optgroup>
+            <optgroup label="Feilsøking og reparasjon" data-i18n-attr="label:quote.group.faults">
+              <option value="fault" data-i18n="quote.service.fault">Feilsøking</option>
+              <option value="repair" data-i18n="quote.service.repair">Reparasjon og utskifting</option>
+            </optgroup>
+            <optgroup label="Elbillading" data-i18n-attr="label:quote.group.ev">
+              <option value="charger" data-i18n="quote.service.charger">Ladeboks hjemme</option>
+              <option value="shared" data-i18n="quote.service.shared">Lading for sameie og borettslag</option>
+            </optgroup>
+            <optgroup label="Smarthus og belysning" data-i18n-attr="label:quote.group.smart">
+              <option value="light" data-i18n="quote.service.light">Belysning</option>
+              <option value="control" data-i18n="quote.service.control">Smarthusstyring</option>
+            </optgroup>
+          </select>
+          <p class="error" id="f-type-error" data-i18n="quote.type.error" hidden>Velg hva slags arbeid det gjelder.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-description" data-i18n="quote.description.label">Beskrivelse</label>
+          <textarea id="f-description" name="description" rows="5" required></textarea>
+          <p class="error" id="f-description-error" data-i18n="quote.description.error" hidden>Beskriv kort hva du trenger hjelp med.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-address" data-i18n="quote.address">Adresse (valgfritt)</label>
+          <input id="f-address" name="address" type="text" placeholder="[ADRESSE]" autocomplete="off">
+        </div>
+
+        <fieldset class="field" id="f-time" role="radiogroup" aria-required="true">
+          <legend data-i18n="quote.time">Ønsket tidspunkt</legend>
+          <label class="choice"><input type="radio" name="time" value="asap"> <span data-i18n="quote.time.asap">Så snart som mulig</span></label>
+          <label class="choice"><input type="radio" name="time" value="week"> <span data-i18n="quote.time.week">Innen en uke</span></label>
+          <label class="choice"><input type="radio" name="time" value="flexible"> <span data-i18n="quote.time.flexible">Fleksibel</span></label>
+          <p class="error" id="f-time-error" data-i18n="quote.time.error" hidden>Velg når du ønsker å få jobben gjort.</p>
+        </fieldset>
+
+        <div class="field">
+          <label for="f-name" data-i18n="quote.name">Navn</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <p class="error" id="f-name-error" data-i18n="quote.name.error" hidden>Skriv inn navnet ditt.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-phone" data-i18n="quote.phone">Telefon (8 siffer)</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" required>
+          <p class="error" id="f-phone-error" data-i18n="quote.phone.error" hidden>Skriv inn et telefonnummer med 8 siffer.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-email" data-i18n="quote.email">E-post</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+          <p class="error" id="f-email-error" data-i18n="quote.email.error" hidden>Skriv inn en gyldig e-postadresse.</p>
+        </div>
+
+        <div class="field">
+          <label class="choice"><input id="f-consent" name="consent" type="checkbox" required> <span data-i18n="quote.consent">Jeg samtykker til at opplysningene brukes til å svare på forespørselen.</span></label>
+          <p class="error" id="f-consent-error" data-i18n="quote.consent.error" hidden>Du må gi samtykke for å fortsette.</p>
+        </div>
+
+        <button class="button button--primary" type="submit" data-i18n="quote.submit" disabled>Be om tilbud</button>
+        <p class="notice" id="f-done" role="status" tabindex="-1" data-i18n="quote.done" hidden>Dette er en demo — forespørselen sendes ikke</p>
+      </form>
     </section>
   </main>
 
