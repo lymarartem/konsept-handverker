@@ -235,9 +235,14 @@ h1 {
 .band .button { background: var(--color-ink); color: var(--color-bg); }
 .band .button:hover { background: var(--color-bg); color: var(--color-ink); }
 
-/* Stub pages */
+/* Services */
+.offer { display: flex; flex-direction: column; padding: var(--space-3); border: var(--line); }
+.includes { margin: var(--space-2) 0; padding: 0; list-style: none; }
+.includes li { padding-block: var(--space-1); border-top: var(--line); }
+.section .offer__price { margin-top: auto; padding-top: var(--space-2); border-top: var(--line-strong); color: var(--color-ink); font-weight: 800; }
+
+/* Inner pages */
 .page { padding-block: var(--space-4) var(--space-5); }
-.stub { margin: 0; padding-top: var(--space-3); border-top: var(--line); color: var(--color-muted); }
 
 /* Contact */
 .contact { display: grid; gap: var(--space-4); margin-block: var(--space-4); }
@@ -335,6 +340,7 @@ button.button:hover { color: var(--color-bg); }
 
 @media (min-width: 64rem) {
   .grid { grid-template-columns: repeat(4, 1fr); }
+  .offers { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {
