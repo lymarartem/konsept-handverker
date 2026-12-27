@@ -27,6 +27,22 @@ test('empty form reports every field in page order', () => {
   assert.deepStrictEqual(validate(empty), fields);
 });
 
+test('description needs at least 10 characters, not counting outer spaces', () => {
+  for (const description of ['', '123456789', '   123456789   ']) {
+    assert.deepStrictEqual(validate({ ...good, description }), ['description'], description);
+  }
+  assert.deepStrictEqual(validate({ ...good, description: '1234567890' }), []);
+});
+
+test('NO and EN mark the description as required with a minimum length', () => {
+  for (const file of ['fa-tilbud.html', 'en/get-a-quote.html']) {
+    const textarea = read(file).match(/<textarea[^>]*id="f-description"[^>]*>/)[0];
+    assert.match(textarea, /\brequired\b/, file);
+    assert.match(textarea, /minlength="10"/, file);
+    assert.match(read(file), /id="f-description-error"[^>]*>[^<]*10 /, file);
+  }
+});
+
 test('phone must be exactly 8 digits', () => {
   for (const phone of ['1234567', '123456789', '1234567a', '+4712345678']) {
     assert.deepStrictEqual(validate({ ...good, phone }), ['phone'], phone);
