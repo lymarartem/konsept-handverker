@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a quote – Strøm &amp; Stø (concept)</title>
+  <meta name="description" content="Request a quote from Strøm &amp; Stø, a fictional electrician in Oslo. Concept page for a portfolio.">
+  <link rel="alternate" hreflang="nb" href="../fa-tilbud.html">
+  <link rel="alternate" hreflang="en" href="get-a-quote.html">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/tilbud.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#innhold">Skip to content</a>
+
+  <header class="header">
+    <div class="wrap header__row">
+      <a class="logo" href="index.html">Strøm <span class="logo__amp">&amp;</span> Stø</a>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../fa-tilbud.html" lang="nb" hreflang="nb">NO</a>
+        <a href="get-a-quote.html" lang="en" hreflang="en" aria-current="true">EN</a>
+      </div>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="meny" hidden>
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="meny" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="get-a-quote.html" aria-current="page">Get a quote</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innhold">
+    <section class="wrap page">
+      <h1>Get a quote</h1>
+      <p class="lead">Describe the job you need an electrician for. This form is a demo, and nothing is sent.</p>
+      <noscript><p class="notice">The form requires JavaScript. This is a demo — the request is not sent.</p></noscript>
+
+      <form class="form" method="dialog" data-demo>
+        <div class="field">
+          <label for="f-type">Type of work</label>
+          <select id="f-type" name="type" required>
+            <option value="">Choose a service</option>
+            <optgroup label="Home">
+              <option value="circuits">New circuits and sockets</option>
+              <option value="board">Fuse box upgrade</option>
+              <option value="renovation">Wiring for renovations</option>
+            </optgroup>
+            <optgroup label="Fault finding and repair">
+              <option value="fault">Fault finding</option>
+              <option value="repair">Repair and replacement</option>
+            </optgroup>
+            <optgroup label="EV charging">
+              <option value="charger">Home charger</option>
+              <option value="shared">Charging for housing associations</option>
+            </optgroup>
+            <optgroup label="Smart home and lighting">
+              <option value="light">Lighting</option>
+              <option value="control">Smart home control</option>
+            </optgroup>
+          </select>
+          <p class="error" id="f-type-error" hidden>Choose the type of work.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-description">Description</label>
+          <textarea id="f-description" name="description" rows="5" required></textarea>
+          <p class="error" id="f-description-error" hidden>Briefly describe what you need help with.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-address">Address (optional)</label>
+          <input id="f-address" name="address" type="text" placeholder="[ADRESSE]" autocomplete="off">
+        </div>
+
+        <fieldset class="field" id="f-time" role="radiogroup" aria-required="true">
+          <legend>Preferred time</legend>
+          <label class="choice"><input type="radio" name="time" value="asap"> <span>As soon as possible</span></label>
+          <label class="choice"><input type="radio" name="time" value="week"> <span>Within a week</span></label>
+          <label class="choice"><input type="radio" name="time" value="flexible"> <span>Flexible</span></label>
+          <p class="error" id="f-time-error" hidden>Choose when you want the work done.</p>
+        </fieldset>
+
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+          <p class="error" id="f-name-error" hidden>Enter your name.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-phone">Phone (8 digits)</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" required>
+          <p class="error" id="f-phone-error" hidden>Enter a phone number with 8 digits.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+          <p class="error" id="f-email-error" hidden>Enter a valid email address.</p>
+        </div>
+
+        <div class="field">
+          <label class="choice"><input id="f-consent" name="consent" type="checkbox" required> <span>I agree that the details may be used to reply to my request.</span></label>
+          <p class="error" id="f-consent-error" hidden>You need to agree to continue.</p>
+        </div>
+
+        <button class="button button--primary" type="submit" disabled>Request a quote</button>
+        <p class="notice" id="f-done" role="status" tabindex="-1" hidden>This is a demo — the request is not sent</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <p>Concept — fictional brand, made by Artem Lymar</p>
+      <p>[ORG.NR]</p>
+    </div>
+  </footer>
+</body>
+</html>

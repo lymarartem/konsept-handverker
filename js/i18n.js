@@ -1,4 +1,5 @@
-// Norwegian (nb) is the text in the HTML; only English lives here.
+// Not loaded by any page: English pages are static files in en/.
+// The dictionary is what the tests compare those pages against.
 (function () {
   'use strict';
 
