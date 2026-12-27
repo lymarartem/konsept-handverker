@@ -37,9 +37,145 @@
   </header>
 
   <main id="innhold">
-    <section class="wrap page">
+    <div class="wrap page">
       <h1 data-i18n="services.heading">Tjenester</h1>
-      <p class="stub" data-i18n="stub">Denne siden er under arbeid.</p>
+      <p class="lead" data-i18n="services.lead">Elektrikerarbeid i Oslo, fra ny stikkontakt til lading av elbilen.</p>
+    </div>
+
+    <section class="section" aria-labelledby="bolig">
+      <div class="wrap">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path d="M5 3h14v18H5zM9 7v4M15 7v4M8 16h8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <h2 id="bolig" data-i18n="quote.group.home">Bolig</h2>
+        <ul class="grid offers">
+          <li class="offer">
+            <h3 data-i18n="quote.service.circuits">Nye kurser og stikkontakter</h3>
+            <p data-i18n="services.circuits.text">Når du trenger strøm flere steder, eller en egen kurs til nytt utstyr.</p>
+            <ul class="includes">
+              <li data-i18n="services.circuits.1">Vurdering av anlegget du har</li>
+              <li data-i18n="services.circuits.2">Ny kurs og kabling</li>
+              <li data-i18n="services.circuits.3">Montering av stikkontakter</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+          <li class="offer">
+            <h3 data-i18n="quote.service.board">Oppgradering av sikringsskap</h3>
+            <p data-i18n="services.board.text">For skap som er gamle, fulle eller uoversiktlige.</p>
+            <ul class="includes">
+              <li data-i18n="services.board.1">Gjennomgang av skapet</li>
+              <li data-i18n="services.board.2">Utskifting av sikringer og vern</li>
+              <li data-i18n="services.board.3">Merking av kursene</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+          <li class="offer">
+            <h3 data-i18n="quote.service.renovation">Elektrisk anlegg ved oppussing</h3>
+            <p data-i18n="services.renovation.text">Strøm og lys planlagt før veggene lukkes.</p>
+            <ul class="includes">
+              <li data-i18n="services.renovation.1">Plan for punkter og brytere</li>
+              <li data-i18n="services.renovation.2">Legging av kabler</li>
+              <li data-i18n="services.renovation.3">Montering når overflatene er klare</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="feil">
+      <div class="wrap">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.5 14.5L20 20M11 7l-3 3h4l-3 3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <h2 id="feil" data-i18n="quote.group.faults">Feilsøking og reparasjon</h2>
+        <ul class="grid offers">
+          <li class="offer">
+            <h3 data-i18n="quote.service.fault">Feilsøking</h3>
+            <p data-i18n="services.fault.text">Når sikringen går, lyset blinker eller en kontakt er død.</p>
+            <ul class="includes">
+              <li data-i18n="services.fault.1">Samtale om hva som skjer</li>
+              <li data-i18n="services.fault.2">Måling og kontroll av kursen</li>
+              <li data-i18n="services.fault.3">Forklaring av feilen og forslag til løsning</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+          <li class="offer">
+            <h3 data-i18n="quote.service.repair">Reparasjon og utskifting</h3>
+            <p data-i18n="services.repair.text">Ødelagte eller slitte deler byttes ut.</p>
+            <ul class="includes">
+              <li data-i18n="services.repair.1">Bytte av stikkontakter og brytere</li>
+              <li data-i18n="services.repair.2">Reparasjon av skadet ledningsnett</li>
+              <li data-i18n="services.repair.3">Test etter utført arbeid</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="elbil">
+      <div class="wrap">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path d="M5 21V4h9v17M3 21h13M10 8l-2 4h3l-2 4M14 10h3v7a2 2 0 0 0 4 0V8l-3-3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <h2 id="elbil" data-i18n="quote.group.ev">Elbillading</h2>
+        <ul class="grid offers">
+          <li class="offer">
+            <h3 data-i18n="quote.service.charger">Ladeboks hjemme</h3>
+            <p data-i18n="services.charger.text">Lading på egen plass, med en kurs som er beregnet for det.</p>
+            <ul class="includes">
+              <li data-i18n="services.charger.1">Vurdering av sikringsskapet</li>
+              <li data-i18n="services.charger.2">Egen kurs til ladeboksen</li>
+              <li data-i18n="services.charger.3">Montering og gjennomgang av bruken</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+          <li class="offer">
+            <h3 data-i18n="quote.service.shared">Lading for sameie og borettslag</h3>
+            <p data-i18n="services.shared.text">En felles løsning for flere parkeringsplasser.</p>
+            <ul class="includes">
+              <li data-i18n="services.shared.1">Befaring sammen med styret</li>
+              <li data-i18n="services.shared.2">Plan for kapasitet og kabelføring</li>
+              <li data-i18n="services.shared.3">Montering av ladepunkter</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="smarthus">
+      <div class="wrap">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><path d="M3 11l9-8 9 8M5 10v11h14V10M9 14a5 5 0 0 1 6 0M11 17h2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <h2 id="smarthus" data-i18n="quote.group.smart">Smarthus og belysning</h2>
+        <ul class="grid offers">
+          <li class="offer">
+            <h3 data-i18n="quote.service.light">Belysning</h3>
+            <p data-i18n="services.light.text">Godt lys der du jobber, spiser og slapper av.</p>
+            <ul class="includes">
+              <li data-i18n="services.light.1">Forslag til plassering</li>
+              <li data-i18n="services.light.2">Montering av lamper og downlights</li>
+              <li data-i18n="services.light.3">Dimmere og brytere</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+          <li class="offer">
+            <h3 data-i18n="quote.service.control">Smarthusstyring</h3>
+            <p data-i18n="services.control.text">Lys og varme styrt fra bryter eller telefon.</p>
+            <ul class="includes">
+              <li data-i18n="services.control.1">Valg av løsning etter behovet</li>
+              <li data-i18n="services.control.2">Montering og oppsett</li>
+              <li data-i18n="services.control.3">Opplæring i daglig bruk</li>
+            </ul>
+            <p class="offer__price" data-i18n="services.price">Pris etter befaring</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="bestill">
+      <div class="wrap band__row">
+        <div>
+          <h2 id="bestill" data-i18n="home.cta">Trenger du elektriker?</h2>
+          <p data-i18n="home.cta.text">Beskriv jobben og be om et tilbud.</p>
+        </div>
+        <p class="actions"><a class="button" href="fa-tilbud.html" data-i18n="nav.quote">Få tilbud</a></p>
+      </div>
     </section>
   </main>
 
