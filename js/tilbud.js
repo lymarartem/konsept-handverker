@@ -8,7 +8,7 @@
   // In page order, so the first invalid field is the one that gets focus.
   const rules = {
     type: filled,
-    description: filled,
+    description: (value) => String(value).trim().length >= 10,
     time: filled,
     name: filled,
     phone: (value) => /^\d{8}$/.test(String(value).replace(/\s/g, '')),

@@ -338,6 +338,11 @@ button.button:hover { color: var(--color-bg); }
   .band .actions { width: auto; margin: 0; }
 }
 
+/* One column: keep the hero photo low, never taller than the default 16rem. */
+@media (max-width: 47.99rem) {
+  .hero .photo { width: 100%; aspect-ratio: 16 / 10; min-height: 0; max-height: 16rem; }
+}
+
 @media (min-width: 64rem) {
   .grid { grid-template-columns: repeat(4, 1fr); }
   .offers { grid-template-columns: repeat(3, 1fr); }

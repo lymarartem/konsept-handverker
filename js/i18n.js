@@ -105,7 +105,7 @@
     'quote.service.light': 'Lighting',
     'quote.service.control': 'Smart home control',
     'quote.description.label': 'Description',
-    'quote.description.error': 'Briefly describe what you need help with.',
+    'quote.description.error': 'Describe what you need help with in at least 10 characters.',
     'quote.address': 'Address (optional)',
     'quote.time': 'Preferred time',
     'quote.time.asap': 'As soon as possible',
