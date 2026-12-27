@@ -186,6 +186,24 @@ h1 {
 .page { padding-block: var(--space-4) var(--space-5); }
 .stub { margin: 0; padding-top: var(--space-3); border-top: var(--line); color: var(--color-muted); }
 
+/* Contact */
+.contact { display: grid; gap: var(--space-4); margin-block: var(--space-4); }
+.contact__list { margin: 0; }
+.contact__list > div { padding-block: var(--space-2); border-top: var(--line); }
+.contact__list dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-muted);
+  font-size: var(--text-s);
+  font-weight: 700;
+}
+.contact__list dd { margin: var(--space-1) 0 0; font-size: var(--text-l); font-weight: 700; overflow-wrap: anywhere; }
+.contact__list .contact__phone dd { font-size: clamp(2.5rem, 11vw, 3.5rem); font-weight: 900; line-height: 1.1; }
+.urgent { padding: var(--space-3); border: var(--line-strong); border-left: 0.5rem solid var(--color-accent); background: var(--color-surface); }
+.urgent h2 { margin: 0 0 var(--space-1); font-size: 1.75rem; font-weight: 900; line-height: 1.15; }
+.urgent p { max-width: 40rem; margin: 0; }
+
 /* Quote form */
 .form { display: grid; gap: var(--space-3); max-width: 40rem; }
 .field { display: grid; gap: var(--space-1); min-width: 0; margin: 0; padding: 0; border: 0; }
@@ -255,6 +273,7 @@ button.button:hover { color: var(--color-bg); }
   }
   .button { flex: 0 0 auto; }
   .form .button { justify-self: start; }
+  .contact { grid-template-columns: 3fr 2fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

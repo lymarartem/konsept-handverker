@@ -64,7 +64,16 @@
     'quote.done': 'This is a demo — the request is not sent',
     'contact.title': 'Contact – Strøm & Stø (concept)',
     'contact.description': 'Contact page for Strøm & Stø, a fictional electrician in Oslo. Concept page for a portfolio.',
-    'contact.heading': 'Contact'
+    'contact.heading': 'Contact',
+    'contact.lead': 'Need an electrician? Describe the job and ask for a quote.',
+    'contact.quote': 'Get a quote',
+    'contact.phone': 'Phone',
+    'contact.email': 'Email',
+    'contact.address': 'Address',
+    'contact.hours': 'Opening hours',
+    'contact.map': '[KART]: placeholder for a map',
+    'contact.urgent': 'Urgent help?',
+    'contact.urgent.text': '[AKUTT-INFO]: placeholder for what to do when it is urgent'
   };
 
   const STORAGE_KEY = 'lang';
