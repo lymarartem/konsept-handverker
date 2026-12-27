@@ -1,0 +1,7 @@
+{
+  "name": "konsept-handverker",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
