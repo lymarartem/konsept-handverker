@@ -1,0 +1,82 @@
+// Norwegian (nb) is the text in the HTML; only English lives here.
+(function () {
+  'use strict';
+
+  const en = {
+    'skip': 'Skip to content',
+    'lang.label': 'Language',
+    'nav.menu': 'Menu',
+    'nav.label': 'Main menu',
+    'nav.home': 'Home',
+    'nav.services': 'Services',
+    'nav.quote': 'Get a quote',
+    'nav.contact': 'Contact',
+    'footer.concept': 'Concept — fictional brand, made by Artem Lymar',
+    'stub': 'This page is a work in progress.',
+    'home.title': 'Strøm & Stø – electrician in Oslo (concept)',
+    'home.description': 'Concept website for Strøm & Stø, a fictional electrician in Oslo. Made for a portfolio.',
+    'home.kicker': 'Electrician in Oslo',
+    'home.heading': 'Steady power. Tidy work.',
+    'home.lead': 'Installation, fault finding and electrical upgrades, at home and at work.',
+    'home.call': 'Call [TELEFON]',
+    'home.photo': '[FOTO]: placeholder for a picture of an electrician at work',
+    'services.title': 'Services – Strøm & Stø (concept)',
+    'services.description': 'Services from Strøm & Stø, a fictional electrician in Oslo. Concept page for a portfolio.',
+    'services.heading': 'Services',
+    'quote.title': 'Get a quote – Strøm & Stø (concept)',
+    'quote.description': 'Request a quote from Strøm & Stø, a fictional electrician in Oslo. Concept page for a portfolio.',
+    'quote.heading': 'Get a quote',
+    'contact.title': 'Contact – Strøm & Stø (concept)',
+    'contact.description': 'Contact page for Strøm & Stø, a fictional electrician in Oslo. Concept page for a portfolio.',
+    'contact.heading': 'Contact'
+  };
+
+  const STORAGE_KEY = 'lang';
+  const originals = new WeakMap();
+
+  // Swaps one value (text or attribute), remembering the Norwegian original.
+  function swap(element, name, key, lang) {
+    let saved = originals.get(element);
+    if (!saved) originals.set(element, (saved = {}));
+    if (!(name in saved)) {
+      saved[name] = name === 'text' ? element.textContent : element.getAttribute(name);
+    }
+    const value = lang === 'en' && key in en ? en[key] : saved[name];
+    if (name === 'text') element.textContent = value;
+    else element.setAttribute(name, value);
+  }
+
+  function applyLanguage(doc, lang) {
+    const next = lang === 'en' ? 'en' : 'nb';
+    doc.documentElement.lang = next;
+    doc.querySelectorAll('[data-i18n]').forEach((el) => {
+      swap(el, 'text', el.getAttribute('data-i18n'), next);
+    });
+    doc.querySelectorAll('[data-i18n-attr]').forEach((el) => {
+      const [name, key] = el.getAttribute('data-i18n-attr').split(':');
+      swap(el, name, key, next);
+    });
+    doc.querySelectorAll('[data-lang]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-lang') === next));
+    });
+    return next;
+  }
+
+  function init(doc, win) {
+    // Storage can throw when the browser blocks it; the switch must still work.
+    let stored = null;
+    try { stored = win.localStorage.getItem(STORAGE_KEY); } catch (e) { /* ignore */ }
+    if (stored === 'en') applyLanguage(doc, 'en');
+
+    doc.querySelectorAll('[data-lang]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const lang = applyLanguage(doc, button.getAttribute('data-lang'));
+        try { win.localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* ignore */ }
+      });
+    });
+    doc.querySelector('.lang').hidden = false;
+  }
+
+  if (typeof module !== 'undefined') module.exports = { en, applyLanguage, init };
+  else init(document, window);
+})();
