@@ -133,7 +133,12 @@
     'contact.hours': 'Opening hours',
     'contact.map': '[KART]: placeholder for a map',
     'contact.urgent': 'Urgent help?',
-    'contact.urgent.text': '[AKUTT-INFO]: placeholder for what to do when it is urgent'
+    'contact.urgent.text': '[AKUTT-INFO]: placeholder for what to do when it is urgent',
+    'notfound.title': 'Page not found – Strøm & Stø (concept)',
+    'notfound.description': 'This page does not exist on the website of Strøm & Stø, a fictional electrician in Oslo.',
+    'notfound.heading': 'Page not found',
+    'notfound.lead': 'The address may be mistyped, or the page has moved.',
+    'notfound.home': 'To the front page'
   };
 
   const STORAGE_KEY = 'lang';
