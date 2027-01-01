@@ -13,9 +13,10 @@ for (const [page, quote, urgent] of [
   const main = read(page).match(/<main[\s\S]*<\/main>/)[0];
 
   test(`${page}: contact placeholders, urgent block and map`, () => {
-    for (const text of ['[TELEFON]', '[E-POST]', '[ADRESSE]', '[ÅPNINGSTIDER]', '[KART]', '[AKUTT-INFO]', urgent]) {
+    for (const text of ['[TELEFON]', '[E-POST]', '[ADRESSE]', '[ÅPNINGSTIDER]', '[AKUTT-INFO]', urgent]) {
       assert.ok(main.includes(text), text);
     }
+    assert.match(main, /class="photo"[\s\S]*?(?:\[KART\]|<img\b[^>]*\balt="[^"]+")/);
     assert.match(main, /class="contact__phone"[\s\S]*?<dd>\[TELEFON\]<\/dd>/);
   });
 

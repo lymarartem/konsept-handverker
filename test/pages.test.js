@@ -43,11 +43,11 @@ for (const page of pages) {
   });
 }
 
-test('home hero has both calls to action and the photo placeholder', () => {
+test('home hero has both calls to action and a picture (or its placeholder)', () => {
   const main = read('index.html').match(/<main[\s\S]*<\/main>/)[0];
   assert.ok(main.includes('Få tilbud'));
   assert.ok(main.includes('Ring [TELEFON]'));
-  assert.ok(main.includes('[FOTO]'));
+  assert.match(main, /class="photo"[\s\S]*?(?:\[FOTO\]|<img\b[^>]*\balt="[^"]+")/);
 });
 
 test('styles respect reduced motion', () => {
