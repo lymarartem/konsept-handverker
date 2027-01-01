@@ -235,6 +235,8 @@ h1 {
 .includes { margin: var(--space-2) 0; padding: 0; list-style: none; }
 .includes li { padding-block: var(--space-1); border-top: var(--line); }
 .section .offer__price { margin-top: auto; padding-top: var(--space-2); border-top: var(--line-strong); color: var(--color-ink); font-weight: 800; }
+/* Groups with two offers: a wide illustration under the heading. */
+.group__art { min-height: 0; aspect-ratio: 3 / 2; margin-bottom: var(--space-3); }
 
 /* Inner pages */
 .page { padding-block: var(--space-4) var(--space-5); }
@@ -353,6 +355,11 @@ button.button:hover { color: var(--color-bg); }
 @media (min-width: 64rem) {
   .grid { grid-template-columns: repeat(4, 1fr); }
   .offers { grid-template-columns: repeat(3, 1fr); }
+  /* Three columns: the illustration takes the third one, as tall as the cards. */
+  .group { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--space-3); }
+  .group > * { grid-column: 1 / -1; }
+  .group > .offers { grid-area: 3 / 1 / 4 / 3; grid-template-columns: repeat(2, 1fr); }
+  .group > .group__art { grid-area: 3 / 3; aspect-ratio: auto; margin: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

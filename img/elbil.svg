@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+<rect width="600" height="750" fill="#eceae2"/>
+<path d="M80 0V750M160 0V750M240 0V750M320 0V750M400 0V750M480 0V750M560 0V750M0 80H600M0 160H600M0 240H600M0 320H600M0 400H600M0 480H600M0 560H600M0 640H600M0 720H600" fill="none" stroke="#c9c5b9" stroke-width="2"/>
+
+<!-- ground -->
+<path d="M-10 510H610V760H-10Z" fill="#c9c5b9"/>
+
+<!-- house wall with cladding, window and roof edge -->
+<path d="M166 166H180V510H166Z" fill="#c9c5b9"/>
+<path d="M-10 120L166 178V510H-10Z" fill="#f6f4ee" stroke="#202326" stroke-width="6"/>
+<path d="M-10 206H166M-10 250H166M-10 294H166M-10 338H166M-10 382H166M-10 426H166M-10 470H166" fill="none" stroke="#c9c5b9" stroke-width="4"/>
+<path d="M-10 84L196 152V184L-10 116Z" fill="#4a4f55" stroke="#202326" stroke-width="6" stroke-linejoin="round"/>
+<g stroke="#202326" stroke-width="6">
+<rect x="20" y="180" width="64" height="62" fill="#dedbd1"/>
+<path d="M52 180v62M20 211h64" stroke-width="4"/>
+</g>
+
+<!-- supply and charger box -->
+<path d="M118 156V266" fill="none" stroke="#202326" stroke-width="13"/>
+<path d="M118 156V266" fill="none" stroke="#ffc800" stroke-width="7"/>
+<rect x="94" y="272" width="68" height="100" rx="14" fill="#c9c5b9"/>
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round">
+<rect x="84" y="262" width="68" height="100" rx="14" fill="#4a4f55"/>
+<circle cx="118" cy="303" r="23" fill="#f6f4ee" stroke-width="4"/>
+<path d="M123 287L107 307H117L113 320L129 299H119Z" fill="#ffc800" stroke-width="4"/>
+<path d="M102 344h32" stroke="#dedbd1" stroke-linecap="round"/>
+</g>
+
+<!-- car shadow on the ground -->
+<path d="M206 504H548L562 522H220Z" fill="#aaa699"/>
+
+<!-- car body, facing away from the wall -->
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round">
+<path d="M198 466V404Q200 386 222 382L266 318Q276 304 296 304H402Q422 304 436 318L494 376L524 384Q542 390 542 410V466Q542 474 532 474H208Q198 474 198 466Z" fill="#8b9096"/>
+<path d="M246 376L282 324Q286 320 292 320H352V376Z" fill="#dedbd1" stroke-width="4"/>
+<path d="M368 320H402Q412 320 420 328L468 376H368Z" fill="#dedbd1" stroke-width="4"/>
+<path d="M360 386V462M246 462V386H480" fill="none" stroke-width="4"/>
+<path d="M318 396h28v9h-28zM374 396h28v9h-28z" fill="#dedbd1" stroke-width="4"/>
+<path d="M522 394h18v20h-14z" fill="#f6f4ee" stroke-width="4"/>
+<path d="M198 394h12v30h-12z" fill="#4a4f55" stroke-width="4"/>
+<path d="M214 474A46 46 0 0 1 306 474ZM426 474A46 46 0 0 1 518 474Z" fill="#33373c"/>
+<circle cx="260" cy="474" r="36" fill="#33373c"/>
+<circle cx="472" cy="474" r="36" fill="#33373c"/>
+<circle cx="260" cy="474" r="16" fill="#dedbd1" stroke-width="4"/>
+<circle cx="472" cy="474" r="16" fill="#dedbd1" stroke-width="4"/>
+<circle cx="230" cy="420" r="15" fill="#f6f4ee" stroke-width="4"/>
+</g>
+<path d="M204 450H214M306 450H426M518 450H536" fill="none" stroke="#4a4f55" stroke-width="6"/>
+
+<!-- ground line -->
+<path d="M-10 510H610" fill="none" stroke="#202326" stroke-width="6"/>
+
+<!-- charging cable -->
+<g fill="none" stroke-linecap="round">
+<path d="M118 364V462C118 510 182 510 182 462C182 432 194 420 224 420" stroke="#202326" stroke-width="15"/>
+<path d="M118 364V462C118 510 182 510 182 462C182 432 194 420 224 420" stroke="#ffc800" stroke-width="8"/>
+</g>
+<g fill="#33373c" stroke="#202326" stroke-width="4" stroke-linejoin="round">
+<path d="M108 362h20v18h-20z"/>
+<path d="M210 408h20v24h-20z"/>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+<rect width="600" height="750" fill="#eceae2"/>
+<path d="M80 0V750M160 0V750M240 0V750M320 0V750M400 0V750M480 0V750M560 0V750M0 80H600M0 160H600M0 240H600M0 320H600M0 400H600M0 480H600M0 560H600M0 640H600M0 720H600" fill="none" stroke="#c9c5b9" stroke-width="2"/>
+
+<!-- ground and house shadow -->
+<path d="M-10 530H610V760H-10Z" fill="#c9c5b9"/>
+<path d="M520 374H534V530H520Z" fill="#c9c5b9"/>
+
+<!-- chimney, roof and attic -->
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round">
+<path d="M418 228h34v78h-34z" fill="#8b9096"/>
+<path d="M52 362L300 212L548 362Z" fill="#4a4f55"/>
+<path d="M112 350L300 236L488 350Z" fill="#dedbd1" stroke-width="4"/>
+<circle cx="300" cy="300" r="25" fill="#f6f4ee" stroke-width="4"/>
+<path d="M300 275v50M275 300h50" stroke-width="4"/>
+<path d="M190 318h48v32h-48zM354 322h56v28h-56z" fill="#aaa699" stroke-width="4"/>
+<path d="M190 330h48M354 332h56" stroke-width="4"/>
+
+<!-- two rooms -->
+<path d="M80 362H520V530H80Z" fill="#c9c5b9"/>
+<path d="M92 376H294V518H92ZM306 376H508V518H306Z" fill="#f6f4ee" stroke-width="4"/>
+</g>
+
+<!-- glow of the one lamp that is on -->
+<circle cx="194" cy="446" r="58" fill="#ffe388" opacity="0.6"/>
+
+<!-- wiring: in from the ground, around the house, branches to lamp and panel -->
+<g fill="none" stroke-linejoin="round">
+<path d="M54 760V504H108V392H492V504H458M194 392V416M412 392V412" stroke="#202326" stroke-width="13"/>
+<path d="M54 760V504H108V392H492V504H458M194 392V416M412 392V412" stroke="#ffc800" stroke-width="7"/>
+</g>
+
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round">
+<!-- lit lamp -->
+<circle cx="194" cy="446" r="12" fill="#ffda55" stroke-width="4"/>
+<path d="M176 416H212L228 442H160Z" fill="#4a4f55"/>
+<!-- sofa -->
+<path d="M146 480Q146 470 156 470H232Q242 470 242 480V500H146Z" fill="#8b9096" stroke-width="4"/>
+<path d="M134 490h18v10h84v-10h18v22H134z" fill="#aaa699" stroke-width="4"/>
+<path d="M144 512v6M244 512v6"/>
+
+<!-- control panel -->
+<rect x="366" y="412" width="92" height="66" rx="8" fill="#dedbd1"/>
+<path d="M376 422h72v28h-72z" fill="#4a4f55" stroke-width="4"/>
+<path d="M386 431h30M386 441h46" stroke="#dedbd1" stroke-width="4" stroke-linecap="round"/>
+<path d="M386 464h.1M412 464h.1M438 464h.1" stroke-width="10" stroke-linecap="round"/>
+
+<!-- low cabinet and plant -->
+<path d="M370 492h88v20h-88z" fill="#aaa699" stroke-width="4"/>
+<path d="M414 492v20M378 512v6M450 512v6" stroke-width="4"/>
+<path d="M336 494C312 480 318 456 336 470C340 446 362 462 342 494Z" fill="#8b9096" stroke-width="4"/>
+<path d="M324 494h30l-5 24h-20z" fill="#4a4f55" stroke-width="4"/>
+</g>
+
+<path d="M-10 530H610" fill="none" stroke="#202326" stroke-width="6"/>
+<!-- the supply stays visible under the ground line -->
+<path d="M54 518V544" fill="none" stroke="#202326" stroke-width="13"/>
+<path d="M54 518V544" fill="none" stroke="#ffc800" stroke-width="7"/>
+</svg>
