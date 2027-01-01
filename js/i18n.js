@@ -19,7 +19,7 @@
     'home.heading': 'Steady power. Tidy work.',
     'home.lead': 'Installation, fault finding and electrical upgrades, at home and at work.',
     'home.call': 'Call [TELEFON]',
-    'home.photo': '[FOTO]: placeholder for a picture of an electrician at work',
+    'home.photo': 'Drawing of an open, tidy fuse box with cables to a lamp and a socket, a spirit level and a closed toolbox.',
     'home.services': 'Services',
     'home.services.install': 'Electrical installations',
     'home.services.install.text': 'New circuits, sockets, fuse boxes and lighting.',

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#eceae2"/>
+<path d="M80 0V800M160 0V800M240 0V800M320 0V800M400 0V800M480 0V800M560 0V800M640 0V800M720 0V800M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800M0 560H800M0 640H800M0 720H800" fill="none" stroke="#c9c5b9" stroke-width="2"/>
+
+<!-- cables: graphite bundles -->
+<g fill="none" stroke="#33373c" stroke-width="7">
+<path d="M310 240V190H0"/>
+<path d="M330 240V170H0"/>
+<path d="M350 240V150H0"/>
+<path d="M390 240V0"/>
+<path d="M412 240V0"/>
+<path d="M360 540V800"/>
+<path d="M382 540V800"/>
+<path d="M404 540V800"/>
+<path d="M438 540V704H800"/>
+<path d="M460 540V682H800"/>
+</g>
+<!-- yellow circuit: up to the lamp, down to the socket -->
+<g fill="none">
+<path d="M480 240V168H650V200M500 540V600H620" stroke="#202326" stroke-width="13"/>
+<path d="M480 240V168H650V200M500 540V600H620" stroke="#ffc800" stroke-width="7"/>
+</g>
+
+<!-- lamp -->
+<circle cx="650" cy="238" r="46" fill="#ffe388" opacity="0.6"/>
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="650" cy="234" r="16" fill="#ffda55"/>
+<path d="M636 196H664L686 230H614Z" fill="#4a4f55"/>
+<path d="M650 268V284M616 256L603 268M684 256L697 268" fill="none"/>
+</g>
+<path d="M638 201L624 225" stroke="#8b9096" stroke-width="6" fill="none"/>
+
+<!-- cabinet shadow and open door -->
+<rect x="264" y="254" width="300" height="300" fill="#c9c5b9"/>
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round">
+<path d="M250 240L170 214V566L250 540Z" fill="#c9c5b9"/>
+<path d="M234 260L186 244V536L234 520Z" fill="#dedbd1" stroke-width="4"/>
+<rect x="194" y="372" width="14" height="38" fill="#4a4f55" stroke-width="4"/>
+
+<!-- cabinet -->
+<rect x="250" y="240" width="300" height="300" fill="#f6f4ee"/>
+<rect x="266" y="256" width="268" height="268" fill="#c9c5b9" stroke-width="4"/>
+</g>
+<path d="M268 258H532V270H280V522H268Z" fill="#aaa699"/>
+
+<!-- rails -->
+<g fill="#8b9096" stroke="#202326" stroke-width="4">
+<rect x="272" y="292" width="256" height="14"/>
+<rect x="272" y="378" width="256" height="14"/>
+<rect x="272" y="464" width="256" height="14"/>
+</g>
+
+<!-- breakers: three rows of six -->
+<g fill="#f6f4ee" stroke="#202326" stroke-width="4">
+<path d="M282 268h36v62h-36zM322 268h36v62h-36zM362 268h36v62h-36zM402 268h36v62h-36zM442 268h36v62h-36zM482 268h36v62h-36z"/>
+<path d="M282 354h36v62h-36zM322 354h36v62h-36zM362 354h36v62h-36zM402 354h36v62h-36zM442 354h36v62h-36zM482 354h36v62h-36z"/>
+<path d="M282 440h36v62h-36zM322 440h36v62h-36zM362 440h36v62h-36zM402 440h36v62h-36zM442 440h36v62h-36zM482 440h36v62h-36z"/>
+</g>
+<path d="M307 270h9v58h-9zM347 270h9v58h-9zM387 270h9v58h-9zM427 270h9v58h-9zM467 270h9v58h-9zM507 270h9v58h-9zM307 356h9v58h-9zM347 356h9v58h-9zM387 356h9v58h-9zM427 356h9v58h-9zM467 356h9v58h-9zM507 356h9v58h-9zM307 442h9v58h-9zM347 442h9v58h-9zM387 442h9v58h-9zM427 442h9v58h-9zM467 442h9v58h-9zM507 442h9v58h-9z" fill="#dedbd1"/>
+<g fill="#4a4f55" stroke="#202326" stroke-width="4">
+<path d="M292 282h16v28h-16zM332 282h16v28h-16zM372 282h16v28h-16zM412 282h16v28h-16zM452 282h16v28h-16zM492 282h16v28h-16zM292 368h16v28h-16zM332 368h16v28h-16zM372 368h16v28h-16zM452 368h16v28h-16zM492 368h16v28h-16zM292 454h16v28h-16zM332 454h16v28h-16zM372 454h16v28h-16zM412 454h16v28h-16zM452 454h16v28h-16zM492 454h16v28h-16z"/>
+</g>
+<!-- the one yellow lever -->
+<rect x="410" y="362" width="20" height="38" fill="#ffc800" stroke="#202326" stroke-width="4"/>
+<path d="M413 366h14v9h-14z" fill="#ffe388"/>
+
+<!-- cable glands -->
+<g fill="#4a4f55" stroke="#202326" stroke-width="4">
+<path d="M300 228h60v14h-60zM380 228h42v14h-42zM468 228h24v14h-24zM350 538h64v14h-64zM428 538h42v14h-42zM488 538h24v14h-24z"/>
+</g>
+
+<!-- spirit level on two pegs, clear of the lamp rays -->
+<g transform="translate(0 24)">
+<path d="M598 278h44v236h-44z" fill="#c9c5b9"/>
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round">
+<rect x="590" y="268" width="40" height="236" fill="#8b9096"/>
+<path d="M590 268h40v24h-40zM590 480h40v24h-40z" fill="#33373c"/>
+<rect x="600" y="356" width="20" height="60" rx="10" fill="#f6f4ee" stroke-width="4"/>
+<circle cx="610" cy="386" r="7" fill="#ffda55" stroke-width="4"/>
+<path d="M600 377h20M600 395h20" stroke-width="4"/>
+<circle cx="610" cy="320" r="11" fill="#f6f4ee" stroke-width="4"/>
+<circle cx="610" cy="452" r="11" fill="#f6f4ee" stroke-width="4"/>
+</g>
+<path d="M596 296h6v48h-6zM596 428h6v48h-6z" fill="#aeb2b7"/>
+</g>
+
+<!-- socket -->
+<path d="M628 576h68v68h-68z" fill="#c9c5b9"/>
+<g stroke="#202326" stroke-width="6">
+<rect x="620" y="566" width="68" height="68" rx="8" fill="#f6f4ee"/>
+<circle cx="654" cy="600" r="23" fill="#dedbd1" stroke-width="4"/>
+</g>
+<circle cx="645" cy="600" r="5" fill="#202326"/>
+<circle cx="663" cy="600" r="5" fill="#202326"/>
+
+<!-- closed toolbox -->
+<path d="M130 648h196v10H130z" fill="#c9c5b9"/>
+<g stroke="#202326" stroke-width="6" stroke-linejoin="round">
+<path d="M180 598V584H252V598" fill="none" stroke-width="12"/>
+<rect x="120" y="612" width="192" height="40" fill="#4a4f55"/>
+<path d="M112 614L124 596H308L320 614Z" fill="#8b9096"/>
+<path d="M150 606h22v22h-22zM260 606h22v22h-22z" fill="#dedbd1" stroke-width="4"/>
+</g>
+<path d="M123 640h186v9H123z" fill="#33373c"/>
+</svg>
