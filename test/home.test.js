@@ -31,10 +31,10 @@ for (const [page, services, quote, headings, steps] of [
     }
   });
 
-  test(`${page}: steps, districts, map placeholder and call to action`, () => {
+  test(`${page}: steps, districts, map (or its placeholder) and call to action`, () => {
     assert.deepStrictEqual(texts(main.match(/<ol[\s\S]*?<\/ol>/)[0], 'h3'), steps);
     assert.match(main, /<ul class="districts">(\s*<li>[^<]+<\/li>){4,}\s*<\/ul>/);
-    assert.ok(main.includes('[KART]'));
+    assert.match(main, /class="districts"[\s\S]*?class="photo"[\s\S]*?(?:\[KART\]|<img\b[^>]*\balt="[^"]+")/);
     assert.ok(main.match(/<section class="band"[\s\S]*?<\/section>/)[0].includes(`href="${quote}"`));
   });
 }
