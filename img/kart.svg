@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#eceae2"/>
+<path d="M80 0V800M160 0V800M240 0V800M320 0V800M400 0V800M480 0V800M560 0V800M640 0V800M720 0V800M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800M0 560H800M0 640H800M0 720H800" fill="none" stroke="#c9c5b9" stroke-width="2"/>
+
+<!-- city blocks, each with the flat offset shadow of the hero drawing -->
+<defs>
+<path id="blocks" d="M-10 -10H92L84 90L-10 98ZM110 -10H214L226 44L196 94L102 88ZM262 -10H372V72L280 84ZM390 -10H478L470 96L390 88ZM496 -10H600L582 104L488 98ZM668 -10H736L722 80L650 92ZM754 -10H810V76L740 82Z
+M-10 130L66 124L72 214L-10 222ZM88 150L176 154V238L118 252L90 220ZM196 174L296 178L306 196L188 192ZM330 170L420 178L396 262L356 258ZM440 188L530 216L508 292L420 268ZM450 110L560 118L548 188L446 160ZM660 130L722 124L730 200L652 204ZM744 122L810 114V210L750 206Z
+M-10 244L74 238L82 318L-10 326ZM98 272L166 262L160 340L96 334ZM372 286L412 292L440 362L384 372ZM436 300L548 318L540 364L458 370ZM652 262L760 268L752 318L668 338ZM778 262H810V308L772 314Z
+M-10 374L120 382L112 448L-10 440ZM140 390L282 400L270 452L232 456L226 496L134 480ZM296 416L372 424L386 484L290 488ZM452 408L466 418L458 428ZM650 396L724 384L740 464L646 470ZM748 380L810 364V470L764 466Z
+M232 506L300 512L330 556L300 570L270 522L232 520ZM332 506L414 504L430 552L352 584ZM626 500L700 494L712 590L600 584ZM724 494L810 500V576L736 590Z
+M372 610L428 586L452 668L392 676L356 640ZM476 612L556 590L580 668L494 690ZM590 612L696 618L688 694L600 682ZM716 612L810 604V700L708 692Z
+M396 700L460 696L484 810H424ZM512 712L600 700L612 810H540ZM624 708L716 718L708 810H632ZM736 718L810 722V810H730Z"/>
+</defs>
+<use href="#blocks" transform="translate(7 7)" fill="#c9c5b9"/>
+<use href="#blocks" fill="#dedbd1" stroke="#202326" stroke-width="4" stroke-linejoin="round"/>
+
+<!-- courtyards and roofs -->
+<g fill="#f6f4ee" stroke="#4a4f55" stroke-width="3">
+<path d="M14 16h46v48H14zM126 16h60v40h-60zM510 14h56v60h-56zM110 176h40v44h-40zM466 130h54v30h-54zM676 150h32v34h-32zM14 270h40v30H14zM678 284h54v22h-54zM160 418h64v26h-64zM668 414h40v32h-40zM640 522h42v40h-42zM506 624h42v38h-42zM620 636h50v28h-50zM534 730h44v50h-44z"/>
+</g>
+
+<!-- two parks with trees -->
+<g fill="#c9c5b9" stroke="#202326" stroke-width="4" stroke-linejoin="round">
+<path d="M186 204L292 208L338 322L306 346L182 336Z"/>
+<path d="M470 428L552 418L564 468L526 508L478 512Z"/>
+</g>
+<path d="M190 322Q250 300 258 250T292 212M474 496Q508 456 556 446" fill="none" stroke="#f6f4ee" stroke-width="8"/>
+<g fill="#aaa699" stroke="#202326" stroke-width="3">
+<circle cx="212" cy="232" r="14"/><circle cx="244" cy="222" r="10"/><circle cx="214" cy="296" r="11"/><circle cx="292" cy="268" r="13"/><circle cx="306" cy="310" r="15"/><circle cx="268" cy="322" r="10"/><circle cx="222" cy="266" r="9"/>
+<circle cx="494" cy="446" r="13"/><circle cx="520" cy="438" r="9"/><circle cx="532" cy="482" r="14"/><circle cx="500" cy="492" r="10"/>
+</g>
+
+<!-- river bank, fjord in the lower corner, then river water over the mouth -->
+<path d="M652 -30C606 80 560 150 610 250S660 420 590 500S420 590 350 650S295 690 270 710" fill="none" stroke="#202326" stroke-width="58"/>
+<path d="M-10 466L84 478L170 530L266 540L314 590L326 656L382 722L410 810H-10Z" fill="#aaa699" stroke="#202326" stroke-width="5" stroke-linejoin="round"/>
+<path d="M652 -30C606 80 560 150 610 250S660 420 590 500S420 590 350 650S295 690 270 710" fill="none" stroke="#aaa699" stroke-width="48"/>
+<path d="M40 530q12-8 24 0t24 0M96 600q12-8 24 0t24 0M36 680q12-8 24 0t24 0M210 690q12-8 24 0t24 0M130 744q12-8 24 0t24 0M262 766q12-8 24 0t24 0M598 150q10-7 20 0M622 356q10-7 20 0M512 552q10-7 20 0" fill="none" stroke="#eceae2" stroke-width="4" stroke-linecap="round"/>
+
+<!-- three main streets; they cross the river as bridges -->
+<g fill="none" stroke-linejoin="round">
+<path d="M-20 118L300 150L560 232L820 240M244 -20L300 150L400 400L440 520L524 820M-20 348L190 366L400 400L620 376L820 326" stroke="#202326" stroke-width="38"/>
+<path d="M-20 118L300 150L560 232L820 240M244 -20L300 150L400 400L440 520L524 820M-20 348L190 366L400 400L620 376L820 326" stroke="#f6f4ee" stroke-width="30"/>
+</g>
+
+<!-- tram line with sleepers and two stops -->
+<g fill="none">
+<path d="M-20 348L190 366L400 400L620 376L820 326" stroke="#4a4f55" stroke-width="16" stroke-dasharray="3 13"/>
+<path d="M-20 348L190 366L400 400L620 376L820 326" stroke="#202326" stroke-width="5"/>
+</g>
+<g fill="#4a4f55" stroke="#202326" stroke-width="3">
+<path d="M132 352h34v18h-34zM646 362h34v18h-34z"/>
+</g>
+
+<!-- pier and two boats -->
+<g stroke="#202326" stroke-width="4" stroke-linejoin="round">
+<path d="M322 592H212V608H322Z" fill="#f6f4ee"/>
+<path d="M228 608v12M262 608v12M296 608v12M228 580v12M262 580v12" fill="none"/>
+<path d="M200 558H250L270 570L250 582H200Z" fill="#f6f4ee"/>
+<path d="M214 622H264L284 635L264 648H214Z" fill="#dedbd1"/>
+<path d="M214 564h22v12h-22zM228 629h22v12h-22z" fill="#4a4f55" stroke-width="3"/>
+</g>
+
+<!-- the circuit: dashed yellow wires from the main mark to five points -->
+<g fill="none" stroke-linecap="square" stroke-dasharray="8 14">
+<path d="M370 356H250V270M430 340H490V230H546M440 384H574V470M366 390H300V464H236M386 420V524H334" stroke="#202326" stroke-width="10"/>
+<path d="M370 356H250V270M430 340H490V230H546M440 384H574V470M366 390H300V464H236M386 420V524H334" stroke="#ffc800" stroke-width="5"/>
+</g>
+<g fill="#ffc800" stroke="#202326" stroke-width="5">
+<circle cx="250" cy="270" r="16"/>
+<circle cx="546" cy="230" r="16"/>
+<circle cx="574" cy="470" r="16"/>
+<circle cx="236" cy="464" r="16"/>
+<circle cx="334" cy="524" r="16"/>
+</g>
+
+<!-- main mark with the bolt -->
+<ellipse cx="406" cy="450" rx="34" ry="11" fill="#4a4f55" opacity="0.35"/>
+<path d="M400 450C382 420 336 408 336 364A64 64 0 1 1 464 364C464 408 418 420 400 450Z" fill="#ffc800" stroke="#202326" stroke-width="7" stroke-linejoin="round"/>
+<path d="M412 318L372 372H398L388 412L430 356H404Z" fill="#202326"/>
+</svg>
